@@ -1,5 +1,3 @@
-<a href="https://framer.cloud/OPNdS"><img src="splash.png" width="800"></a>
-
 ## December 14, 2017
 
 * Live updating is live! Gotcha now updates thirty times a second, so your draggable content won't break the layout. Values also update live.
