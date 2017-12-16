@@ -1,3 +1,6 @@
+## December 16, 2017
+* Included `fullscreen` as an option in the Device dropdown menu. Selecting this device is the same as choosing "Canvas" from Framer's Preview window.
+
 ## December 14, 2017
 
 * Live updating is live! Gotcha now updates thirty times a second, so your draggable content won't break the layout. Values also update live.
