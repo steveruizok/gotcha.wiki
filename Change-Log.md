@@ -1,3 +1,6 @@
+## December 17, 2017
+* Performance improvement: knocked down the update interval and managed to save four getClientRects() calls per interval. Should work better in the browser now.
+
 ## December 16, 2017
 * Included `fullscreen` as an option in the Device dropdown menu. Selecting this device is the same as choosing "Canvas" from Framer's Preview window.
 
