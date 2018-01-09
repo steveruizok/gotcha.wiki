@@ -1,1 +1,1 @@
-Welcome to the gotcha wiki!
+Welcome to the Gotcha wiki.
